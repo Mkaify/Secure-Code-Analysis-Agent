@@ -1,0 +1,36 @@
+# =========================
+# Security & Environments
+# =========================
+.env
+.env.*
+venv/
+env/
+
+# =========================
+# Python & Backend
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Vector Database (Local RAG Memory)
+# Prevents uploading heavy database chunks
+chroma_data/
+chromadb/
+
+# =========================
+# Node.js & Next.js (Frontend)
+# =========================
+node_modules/
+.next/
+out/
+build/
+npm-debug.log*
+
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+Thumbs.db
